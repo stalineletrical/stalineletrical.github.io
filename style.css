@@ -2,33 +2,60 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #0a0f24;
+  background: #0b1229;
   color: #fff;
   text-align: center;
 }
 
-.hero {
-  padding: 20px;
-}
-
-.card-image {
-  max-width: 330px;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
-}
-
-.info {
-  margin: 20px auto;
-  max-width: 600px;
+.header {
+  padding: 30px 10px;
   background: #111a33;
-  padding: 20px;
-  border-radius: 10px;
+  border-bottom: 3px solid #ff9800;
 }
 
-a { color: #ff9800; }
+.logo {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
 
-footer {
+.tagline {
+  color: #ff9800;
+  font-size: 14px;
+}
+
+.hero {
+  padding: 30px 20px;
+  background: linear-gradient(180deg, #111a33, #0b1229);
+}
+
+.services {
+  padding: 30px 20px;
+}
+
+.services ul {
+  list-style: none;
+  padding: 0;
+  line-height: 2.2;
+  font-size: 18px;
+}
+
+.contact {
+  background: #111a33;
+  padding: 30px 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 600px;
+}
+
+a {
+  color: #ff9800;
+  text-decoration: none;
+}
+
+.footer {
   margin-top: 40px;
   padding: 20px;
   background: #070b18;
+  color: #aaa;
 }
